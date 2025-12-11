@@ -1,4 +1,35 @@
-.venv/
-notebooks/.ipynb_checkpoints/
-.DS_Store
+# Python
 __pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.eggs/
+
+# Jupyter
+notebooks/.ipynb_checkpoints/
+.ipynb_checkpoints/
+
+# Environment
+.env
+.env.local
+
+#IDE
+.vscode/
+.idea/
+*.swp
+
+.DS_Store
+Thumbs.db
+
+# Cache
+.cache/
+*.cache
+
+# Build
+dist/
+build/
+
+# Large files
+*.pdf
+!visualizations/*.pdf
